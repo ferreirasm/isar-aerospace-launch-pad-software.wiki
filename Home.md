@@ -14,11 +14,24 @@ In the assingnment B version, user can see informations about temperature, traje
 
 ## Architecture
 
+To facilitate the maintenance, the organization and the comprehension of the code. The interface architecture is divide in following folders, Feature, Models, Service and shared.
+
 ### Feature
+The folder Feature include all funcionalities responsible to sctructure the interface visualization and user interaction. In this project we have three subfolder, responsible to separate the main components, they are:
+  * Home
+  * Sidebar
+  * Content
 
 ### Models
+The folder Models include all models of data structure to be received or send by interface. In this project we have:
+  * LaunchDataModel.ts
+  * VelocityModel.ts
 
 ### Service
+The folder Service include all services files responsible to connect the interface to API by requests. In this project we have only one service:
+  * LaunchDataService.ts 
 
 ### shared
-
+The folder shared include icons and global component that can called for any feature. In this project we have two subfolders that separate icons and components:
+ * icons
+ * components
