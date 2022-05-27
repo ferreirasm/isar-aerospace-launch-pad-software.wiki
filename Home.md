@@ -1,5 +1,18 @@
 # Welcome to the isar-aerospace-launch-pad-software wiki!
 
-## Assignment A
+## Functionalities
+
+### Assignment A
 
 ## Assignment B
+
+## Architecture
+
+### Feature
+
+### Models
+
+### Service
+
+### shared
+
