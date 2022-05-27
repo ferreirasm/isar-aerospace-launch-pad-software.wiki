@@ -4,7 +4,7 @@
 
 ### Assignment A
 
-## Assignment B
+### Assignment B
 
 ## Architecture
 
